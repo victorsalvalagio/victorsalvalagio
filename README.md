@@ -83,8 +83,8 @@ Alguns dos projetos que serão adicionados:
 
 ## 📫 Contato
 
-* 💼 LinkedIn: **em breve**
-* 📧 E-mail: **em breve**
+* 💼 LinkedIn: https://www.linkedin.com/in/victor-salvalagio-b62b1b306?utm_source=share_via&utm_content=profile&utm_medium=member_ios
+* 📧 E-mail: victorsalvalagio18@hotmail.com
 
 ---
 
