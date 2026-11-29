@@ -1,51 +1,65 @@
-# Olá, eu sou o Victor!
+# Olá, eu sou o Victor! 👋
 
- Estudante de **Engenharia da Computação**
- Interessado em **Infraestrutura de TI** e **Cybersecurity**
- Atualmente desenvolvendo projetos para colocar em prática meus conhecimentos em tecnologia.
+🎓 Estudante de **Engenharia da Computação**<br>
+🖥️ Atuo na área de **Infraestrutura de TI**<br>
+🔐 Interessado em **Cybersecurity** e **automação**<br>
+🚀 Desenvolvendo projetos para colocar em prática o que aprendo, dos estudos ao trabalho
 
 ---
 
 ## 🚀 Sobre mim
 
-Sou estudante de Engenharia da Computação e atualmente atuo na área de **Infraestrutura de TI**.
+Sou estudante de Engenharia da Computação e atuo na área de **Infraestrutura de TI**, com o dia a dia em
+servidores Windows, Active Directory, redes e suporte. Gosto de automatizar tarefas repetitivas com
+PowerShell e Python e de criar sistemas que resolvem problemas reais do trabalho.
 
 Tenho interesse principalmente em:
 
-*  Infraestrutura e suporte de TI
-*  Redes e administração de sistemas
-*  Cybersecurity
-*  Banco de dados
-*  Desenvolvimento de software
-*  Homelab e servidores
+* Infraestrutura e suporte de TI
+* Redes e administração de sistemas
+* Automação de estações e servidores
+* Cybersecurity
+* Banco de dados
+* Desenvolvimento de software
+* Homelab e servidores
 
-Este GitHub é onde pretendo registrar meus projetos, estudos e minha evolução na área de tecnologia.
+Este GitHub é onde registro meus projetos, estudos e minha evolução na área de tecnologia.
 
 ---
 
 ## 🛠️ Tecnologias e ferramentas
 
-### 💻 Programação
+### 💻 Programação e automação
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python" alt="Python" />
-  <img src="https://skillicons.dev/icons?i=java" alt="Java" />
-  <img src="https://skillicons.dev/icons?i=c" alt="C" />
-  <img src="https://skillicons.dev/icons?i=javascript" alt="JavaScript" />
-  <img src="https://skillicons.dev/icons?i=html" alt="HTML" />
-  <img src="https://skillicons.dev/icons?i=css" alt="CSS" />
+  <img src="https://skillicons.dev/icons?i=python,powershell,bash,java,c" alt="Python, PowerShell, Bash, Java e C" />
+</p>
+
+### 🌐 Desenvolvimento web
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,javascript,fastapi" alt="HTML, CSS, JavaScript e FastAPI" />
 </p>
 
 ### 🗄️ Banco de dados
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" />
+  <img src="https://skillicons.dev/icons?i=mysql,sqlite" alt="MySQL e SQLite" />
+</p>
+<p>
+  <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" alt="MariaDB" />
 </p>
 
-### 🌐 Infraestrutura e sistemas
+### 🖧 Infraestrutura, redes e gerenciamento
 
 <p>
   <img src="https://skillicons.dev/icons?i=windows,linux" alt="Windows e Linux" />
+</p>
+<p>
+  <img src="https://img.shields.io/badge/Windows_Server-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Windows Server" />
+  <img src="https://img.shields.io/badge/Active_Directory-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="Active Directory" />
+  <img src="https://img.shields.io/badge/RMM_e_automação_de_endpoints-2B2B2B?style=for-the-badge&logo=powershell&logoColor=white" alt="Ferramentas de RMM e automação de endpoints" />
+  <img src="https://img.shields.io/badge/Redes_(VLANs,_Cisco)-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Redes: VLANs, Cisco e diagnóstico" />
 </p>
 
 ### 🔧 Ferramentas
@@ -58,15 +72,19 @@ Este GitHub é onde pretendo registrar meus projetos, estudos e minha evolução
 
 ## 📂 Projetos
 
-🔨 **Em construção...**
+| Projeto | O que é | Tecnologias |
+|---|---|---|
+| 💰 [**Bolso**](https://github.com/victorsalvalagio/bolso) | App de finanças pessoais: gastos, contas fixas e parcelas, calendário e aviso de vencimento. Instala com um clique no Windows. | HTML, CSS, JavaScript |
+| 🔑 **Lynx License Manager** | Sistema para controlar as licenças de software de uma empresa: compras, vencimentos, chaves e atribuições, com perfis de acesso, auditoria e backup. *(Código privado, projeto corporativo.)* | Python, FastAPI, MySQL, JavaScript |
+| 🌐 [**Portfólio**](https://github.com/victorsalvalagio/portfolio) | Meu site pessoal, com projetos, habilidades e contato. | HTML, CSS, JavaScript |
+| ▶️ [**YouTube - Interface**](https://github.com/victorsalvalagio/youtube) | Reprodução da página inicial do YouTube, responsiva. | HTML, CSS, JavaScript |
+| ✅ [**To-Do List**](https://github.com/victorsalvalagio/todo-list) | Lista de tarefas para adicionar, editar e excluir tarefas. | HTML, CSS, JavaScript |
 
-Alguns dos projetos que serão adicionados:
+### 🔨 Próximos projetos
 
-* 💻 **IT Asset Manager** — sistema para gerenciamento e acompanhamento de equipamentos de TI
-* 🌐 **Portfólio pessoal** — meu site pessoal desenvolvido com HTML, CSS e JavaScript
-* 💾 **Projetos de Banco de Dados** — projetos acadêmicos utilizando SQL
-* 🏠 **Home Server** — projetos envolvendo servidores, DNS e serviços em rede
 * 🔐 **Cybersecurity** — projetos e laboratórios voltados para segurança da informação
+* 🏠 **Home Server** — servidores, DNS e serviços em rede
+* 💾 **Banco de dados** — projetos acadêmicos com SQL
 
 ---
 
@@ -83,7 +101,7 @@ Alguns dos projetos que serão adicionados:
 
 ## 📫 Contato
 
-* 💼 LinkedIn: https://www.linkedin.com/in/victor-salvalagio-b62b1b306?utm_source=share_via&utm_content=profile&utm_medium=member_ios
+* 💼 LinkedIn: [victor-salvalagio](https://www.linkedin.com/in/victor-salvalagio-b62b1b306)
 * 📧 E-mail: victorsalvalagio18@hotmail.com
 
 ---
