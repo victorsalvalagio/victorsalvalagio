@@ -75,14 +75,16 @@ Este GitHub é onde registro meus projetos, estudos e minha evolução na área 
 | Projeto | O que é | Tecnologias |
 |---|---|---|
 | 💰 [**Bolso**](https://github.com/victorsalvalagio/bolso) | App de finanças pessoais: gastos, contas fixas e parcelas, calendário e aviso de vencimento. Instala com um clique no Windows. | HTML, CSS, JavaScript |
+| 🏥 **FilaMed** | Sistema de senhas e filas para clínicas e hospitais: totem com impressão, painel de TV com chamada por voz, tela do atendente, relatórios e administração de várias unidades, tudo em tempo real. *(Código privado.)* | Python, FastAPI, SQLite, WebSocket, JavaScript |
 | 🔑 **Lynx License Manager** | Sistema para controlar as licenças de software de uma empresa: compras, vencimentos, chaves e atribuições, com perfis de acesso, auditoria e backup. *(Código privado, projeto corporativo.)* | Python, FastAPI, MySQL, JavaScript |
+| ⚙️ **Automação de implantação** | Scripts que instalam e atualizam sistemas corporativos nos computadores da empresa, de forma remota, por ferramenta de RMM. *(Código privado, uso interno.)* | PowerShell |
 | 🌐 [**Portfólio**](https://github.com/victorsalvalagio/portfolio) | Meu site pessoal, com projetos, habilidades e contato. | HTML, CSS, JavaScript |
 | ▶️ [**YouTube - Interface**](https://github.com/victorsalvalagio/youtube) | Reprodução da página inicial do YouTube, responsiva. | HTML, CSS, JavaScript |
 | ✅ [**To-Do List**](https://github.com/victorsalvalagio/todo-list) | Lista de tarefas para adicionar, editar e excluir tarefas. | HTML, CSS, JavaScript |
 
 ### 🔨 Próximos projetos
 
-* 🔐 **Cybersecurity** — projetos e laboratórios voltados para segurança da informação
+* 🔐 **Auditor de hardening do Windows** — confere a máquina contra boas práticas de segurança (CIS Benchmarks) e gera um relatório com nota, em PowerShell
 * 🏠 **Home Server** — servidores, DNS e serviços em rede
 * 💾 **Banco de dados** — projetos acadêmicos com SQL
 
@@ -92,7 +94,7 @@ Este GitHub é onde registro meus projetos, estudos e minha evolução na área 
 
 * Infraestrutura de TI
 * Redes de computadores
-* Cybersecurity
+* Cybersecurity (trilha Cyber Security 101, no TryHackMe)
 * Banco de dados
 * Desenvolvimento de sistemas
 * Administração de servidores
