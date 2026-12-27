@@ -78,7 +78,7 @@ Este GitHub é onde registro meus projetos, estudos e minha evolução na área 
 | 🏥 **FilaMed** | Sistema de senhas e filas para clínicas e hospitais: totem com impressão, painel de TV com chamada por voz, tela do atendente, relatórios e administração de várias unidades, tudo em tempo real. *(Código privado.)* | Python, FastAPI, SQLite, WebSocket, JavaScript |
 | 🔑 **Lynx License Manager** | Sistema para controlar as licenças de software de uma empresa: compras, vencimentos, chaves e atribuições, com perfis de acesso, auditoria e backup. *(Código privado, projeto corporativo.)* | Python, FastAPI, MySQL, JavaScript |
 | ⚙️ **Automação de implantação** | Scripts que instalam e atualizam sistemas corporativos nos computadores da empresa, de forma remota, por ferramenta de RMM. *(Código privado, uso interno.)* | PowerShell |
-| 🌐 [**Portfólio**](https://github.com/victorsalvalagio/portfolio) | Meu site pessoal, com projetos, habilidades e contato. | HTML, CSS, JavaScript |
+| 🌐 [**Portfólio**](https://victorsalvalagio.github.io/portfolio/) | Meu site pessoal, com projetos, habilidades e contato. ([código](https://github.com/victorsalvalagio/portfolio)) | HTML, CSS, JavaScript |
 | ▶️ [**YouTube - Interface**](https://github.com/victorsalvalagio/youtube) | Reprodução da página inicial do YouTube, responsiva. | HTML, CSS, JavaScript |
 | ✅ [**To-Do List**](https://github.com/victorsalvalagio/todo-list) | Lista de tarefas para adicionar, editar e excluir tarefas. | HTML, CSS, JavaScript |
 
@@ -103,6 +103,7 @@ Este GitHub é onde registro meus projetos, estudos e minha evolução na área 
 
 ## 📫 Contato
 
+* 🌐 Site: [victorsalvalagio.github.io/portfolio](https://victorsalvalagio.github.io/portfolio/)
 * 💼 LinkedIn: [victor-salvalagio](https://www.linkedin.com/in/victor-salvalagio-b62b1b306)
 * 📧 E-mail: victorsalvalagio18@gmail.com
 
