@@ -104,7 +104,7 @@ Este GitHub é onde registro meus projetos, estudos e minha evolução na área 
 ## 📫 Contato
 
 * 💼 LinkedIn: [victor-salvalagio](https://www.linkedin.com/in/victor-salvalagio-b62b1b306)
-* 📧 E-mail: victorsalvalagio18@hotmail.com
+* 📧 E-mail: victorsalvalagio18@gmail.com
 
 ---
 
